@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Food Menu</h1>
+    
+    <div class="container">
+        <div class="form">
+            <input type="text" placeholder="Food image URL" id="imageUrl">
+            <input type="text" placeholder="Food name" id="foodName">
+            
+            <div class="category-row">
+                <input type="text" placeholder="Category (e.g. Snacks)" id="category">
+                <select id="n-veg">
+                    <option value="veg">Veg</option>
+                    <option value="nonveg">Non-Veg</option>
+                </select>
+            </div>
+
+            <input type="text" placeholder="Price" id="price">
+            <textarea placeholder="Description" id="description"></textarea>
+            
+            <button id="addItem">Add Item</button>
+        </div>
+
+        <div class="filters">
+            <input type="text" placeholder="Search food..." id="searchField">
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="veg">Veg</option>
+                <option value="nonveg">Non-Veg</option>
+            </select>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+p{
+    font-family: "Dancing Script", cursive;
+    font: size 10px;
+    font-weight: bold;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.container{
+    height: 500px;
+    width: 500px;
+    background-color: blanchedalmond;
+    border: 6px goldenrod;
+    border-style: groove;
+    padding:10px 20px 20px 10px;
+    display:flex;
+    /* align-items: center;
+    justify-content: center; */
+}
+.child{
+    height:180px;
+    width: 180px;
+    background-color: rgb(72, 48, 18);
+    padding:10px 20px 20px 10px; 
+    /*top right bottom left */
+    margin: 140px ;
+    border: 6px goldenrod;
+    border-style: groove;
+    font-weight: lighter;
+
+}
+span{
+    background-color: red;;
+}
+#block{
+    background-color: rgb(13, 120, 213);
+}

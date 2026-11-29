@@ -1,0 +1,74 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background:linear-gradient(to right,rgb(117, 117, 177),rgb(116, 212, 116));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+span.msg{
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.container{
+    height: 300px;
+    width: 400px;
+    background-color: white;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+}
+button{
+    background-color: blue;
+    color: white;
+    border: none;
+    height:auto;
+    padding: 5px 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+
+}
+h1{
+    margin:12px;
+    color:white;
+}
+.card{
+    margin:10px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:5px;
+}
+input{
+    width:300px;
+    height: 23px;
+    /* border-color: aqua; */
+}
+.add:hover{
+    background-color: rgb(61, 61, 131);
+}
+
+input:focus{
+    outline:1px solid rgb(44, 68, 157)
+}
+.student-style{
+    background-color: aquamarine;
+    color:azure;
+    list-style:none;
+    border: solid 2px beige;
+    padding:12px;
+    width:350px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* linearGradient(to direction, color1,color2) */

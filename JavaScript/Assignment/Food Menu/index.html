@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <h1>Food Menu</h1>
+    <div class="cointainer">
+        <input type="text" placeholder="Food Image URL">
+        <input type="text" placeholder="Food Name">
+        <input type="text" placeholder="Category (e.g. Snacks)">
+        <input type="text" placeholder="Price">
+        <div class="des_btn">
+            <textarea name="Description" id="description" placeholder="Description"></textarea>
+            <button id="addItem">Add Item</button>
+        </div>
+        <div class="filter">
+            
+            <input type="text" name="Search" id="searchField" placeholder="Search Food....">
+            <select name="category" id="category">
+                <option value="allCategories">All Categories</option>
+                <option value="Snacks">Snacks</option>
+                <option value="Lunch">Lunch</option>
+                <option value="Breakfast">Breakfast</option>
+                <option value="veg">Pure Veg</option>
+                <option value="nonveg">Non-Veg</option>
+            </select>
+
+        </div>
+        <div class="card">
+            <div id="image">
+                <img src="./FoodImage/Butter Paneer.jpg" alt="Butter Panner">
+            </div>
+            <div id="info">
+                <span><h4>Butter Paneer</h4></span>
+                <span><h4>Veg</h4></span>
+            </div>
+            <div class="imgDes"><emp><i>Fresh butter and paneer from DDC</i></emp></div>
+            <p>Rs.350</p>
+            <div id="button">
+                <button>Toogle</button>
+                <button>Delete</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

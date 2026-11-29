@@ -1,0 +1,43 @@
+:root{
+    --primary:beige;
+}
+
+body{
+        height: 500px;
+        width: 500px;
+        justify-items: center;
+         /* justify-content: center; */
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+}
+        .parent{
+            height: 100vh;
+            width: 100vh;
+            background-color: antiquewhite;
+        }
+        .childOne{
+            height: 20%;
+            width: 20%;
+            background-color: var(--primary);
+        }
+        .childTwo{
+            height: 20%;
+            width: 20%;
+            background-color: var(--primary);
+        }.childThree{
+            height: 20%;
+            width: 20%;
+            background-color: red;
+        }.childFour{
+            height: 20%;
+            width: 20%;
+            background-color: var(--primary);
+        }
+        #unique{
+            height: 20%;
+            width: 20%;
+            background-color: var(--primary);
+        }

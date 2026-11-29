@@ -1,0 +1,33 @@
+.like-container {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 10px;
+          font-family: system-ui, sans-serif;
+        }
+
+        .like-btn,.dislike-btn {
+          background: #e11da6;
+          color: white;
+          border: none;
+          border-radius: 20px;
+          padding: 8px 20px;
+          font-size: 15px;
+          cursor: pointer;
+        }
+
+        .like-btn:hover {
+          background: #be123c;
+        }
+
+        .like-count,.dislike-count {
+          margin: 0;
+          font-size: 16px;
+          color: #333;
+        }
+
+        .dislike-count {
+          margin: 0;
+          font-size: 16px;
+          color: #333;
+        }

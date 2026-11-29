@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Circuit — audio &amp; everyday tech</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brandblock">
+        <div class="logo"><span class="logo-mark">◲</span> Circuit</div>
+        <p class="tagline">audio &amp; everyday tech</p>
+      </div>
+      <button id="cartBtn" class="cart-btn" type="button">
+        <span class="cart-ico">🛒</span> Cart
+        <span id="cartCount" class="cart-count" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+
+    <!-- ===== SIDEBAR: the filter controls ===== -->
+    <aside class="sidebar">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Filters</h2>
+          <button id="clearBtn" class="clear" type="button">Clear all</button>
+        </div>
+
+        <div class="field">
+          <label for="search">Search</label>
+          <input id="search" type="text" placeholder="Try “Sony” or “buds”…" />
+        </div>
+
+        <div class="field">
+          <span class="field-label">Category</span>
+          <div id="categoryBox" class="checks"><!-- built by app.js --></div>
+        </div>
+
+        <div class="field">
+          <span class="field-label">Price</span>
+          <div class="range">
+            <input id="minPrice" type="number" min="0" placeholder="Min" />
+            <span class="dash">–</span>
+            <input id="maxPrice" type="number" min="0" placeholder="Max" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="rating">Minimum rating</label>
+          <select id="rating">
+            <option value="0">Any rating</option>
+            <option value="4">4.0 &amp; up</option>
+            <option value="4.5">4.5 &amp; up</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="toggle">
+            <input id="inStock" type="checkbox" />
+            <span>In stock only</span>
+          </label>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ===== RESULTS ===== -->
+    <section class="results">
+      <div class="results-head">
+        <p id="resultCount" class="count">Showing all products</p>
+        <label class="sort">
+          Sort by
+          <select id="sort">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Top rated</option>
+            <option value="name">Name (A–Z)</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="grid" class="grid"><!-- cards built by app.js --></div>
+
+      <div id="emptyState" class="empty" hidden>
+        <div class="empty-mark">⃠</div>
+        <h3>No products match your filters</h3>
+        <p>Try widening the price range or clearing a filter.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== CART DRAWER ===== -->
+  <div id="cartOverlay" class="overlay" hidden></div>
+  <aside id="cartDrawer" class="drawer" aria-label="Shopping cart">
+    <div class="drawer-head">
+      <h2>Your cart</h2>
+      <button id="cartClose" class="drawer-close" type="button" aria-label="Close">×</button>
+    </div>
+    <div id="cartLines" class="cart-lines"><!-- rows built by app.js --></div>
+    <p id="cartEmpty" class="cart-empty">Your cart is empty — add something!</p>
+    <div class="drawer-foot">
+      <span class="foot-label">Total</span>
+      <span id="cartTotal" class="cart-total">$0.00</span>
+    </div>
+  </aside>
+
+  <!-- type="module" lets our files use import / export (Modern JS, slide 31+) -->
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

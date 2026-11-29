@@ -1,0 +1,25 @@
+body{
+    margin:0;
+}
+
+.sticky{
+    position: sticky;
+    top: 0;
+    background: orange;
+    padding: 15px;
+    text-align: center;
+}
+
+.fixed{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: red;
+    color: white;
+    padding: 10px;
+}
+
+.content{
+    padding: 20px;
+    height: 1500px; /* Makes the page scroll */
+}
