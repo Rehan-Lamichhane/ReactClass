@@ -4,10 +4,13 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "node --watch index.js" 
+    "dev": "node --watch indexExpress.js"
   },
   "keywords": [],
   "author": "Rehan Lamichhane",
   "license": "ISC",
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
